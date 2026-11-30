@@ -1,0 +1,30 @@
+{
+  "key": "teamHeart",
+  "displayName": "Trái tim hồng",
+  "source": "Toy_PinkHeart_FTUE",
+  "dims": [
+    11,
+    12,
+    8
+  ],
+  "colorMap": {
+    "3": "R",
+    "10": "P",
+    "11": "K"
+  },
+  "layers": [
+    "......................................3..........3......................................",
+    "...........................3.........333........333.........3...........................",
+    "..........................333.......33333......33333.......333..........................",
+    "..............33333.....3333333....3333333....3333333....3333333.....33333..............",
+    "...33333.....3333333...333333333..333333333..333333333..333333333...3333333.....33333...",
+    "..3333333...333333333.33333333333333333333333333333333333333333333.333333333...3333333..",
+    ".AAAAAAAAA.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.AAAAAAAAA.",
+    ".AAAAAAAAA.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.AAAAAAAAA.",
+    ".AAAAAAAAA.A.AAAAAAA.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.AAAAAAA.A.AAAAAAAAA.",
+    ".BBBB.BBBB.BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.BBBB.BBBB.",
+    "............BBBB.BBBB..BBBB.BBBB..BBBB.BBBB..BBBB.BBBB..BBBB.BBBB..BBBB.BBBB............",
+    "........................BB...BB....BB...BB....BB...BB....BB...BB........................"
+  ],
+  "expectedVoxels": 594
+}

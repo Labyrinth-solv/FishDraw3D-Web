@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "generatorVersion": 5,
+  "packVersion": "2026.11.27-compact",
+  "levels": [
+    {
+      "levelId": "10000000-0000-4000-8000-000000000016",
+      "file": "levels/compact_compass_coin.json",
+      "sha256": "6a1c61f40beaf2b5a8e25c22c02bdee82b49ba48d18ca38a1b7edb7fc16a623c"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000017",
+      "file": "levels/compact_panda.json",
+      "sha256": "3faaa58005d8fa8d5ae5d5cc5dc68913732cfc55aaf24eebb96c9e3b0222f7e5"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000003",
+      "file": "levels/L0003_ga-con.json",
+      "sha256": "08ba82c0d96608dba12d70dd98a56887d4e6715d2dfad0b0a343d6cccff8b666"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000004",
+      "file": "levels/L0004_hop-qua-soc.json",
+      "sha256": "499d40947d6337f216def7d82163f3c3baa26bf542f7600cfbedcb474161f5e7"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000005",
+      "file": "levels/L0005_qua-tao.json",
+      "sha256": "e2ef1f08dbad2f72568f022d6a49805156e85c513effdca1a91d48dc9c2b8001"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000018",
+      "file": "levels/compact_sailboat.json",
+      "sha256": "3e58c184d6c068a380ab7dbe2488627b94837b2fb2992c8def454e2be1af04e3"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000019",
+      "file": "levels/compact_pufferfish.json",
+      "sha256": "06826fa64f618181cde8419f540c9139d87610e4f0fd7b66820f63f425b3df72"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000020",
+      "file": "levels/compact_coffee_cup.json",
+      "sha256": "16dac4089c1223dead5e1729958952d0620b2d44cb0fc11cb692f519aa6aa3a8"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000021",
+      "file": "levels/compact_treasure_chest.json",
+      "sha256": "dc8976f0732be9eb491eab01ab9f65a037b9931610698fb98d0b2765539871e5"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000022",
+      "file": "levels/compact_smile.json",
+      "sha256": "5d865595b95fd0af7f9af3408b0be016e343957b24e832ad61d1c2ef8e170019"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000011",
+      "file": "levels/L0011_trong-le-hoi.json",
+      "sha256": "598d94ee18e3a7aade0bae10318e56b4f9492a721ec209a3cc72b8eaabac7d29"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000012",
+      "file": "levels/L0012_oc-sen-vo-xoan.json",
+      "sha256": "ff2c9d039e17fe8a8e3c472bd53f08d47d3c192f00558fdd14270a884b1e2348"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000013",
+      "file": "levels/L0013_qua-dua-hau.json",
+      "sha256": "c33bbba1c8f6f40539736a0d58c02e7bb20e9f7bc47412e79b5c5788567e83b3"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000014",
+      "file": "levels/L0014_may-anh-lay-lien.json",
+      "sha256": "9241821788ee603557dc5a43417456d1878d264e2718f59f9a192c02c3abc6ad"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000015",
+      "file": "levels/L0015_xuc-xac-keo.json",
+      "sha256": "16ed0a98a51841534a3bbc3447e704f0f97569fe602a652dcb23e78cc4762a23"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000001",
+      "file": "levels/L0016_hop-qua-caro.json",
+      "sha256": "316a5afbf1433bd0a419dd1c70e34ca04a8ca993804014517c4696b493d5b07d"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000002",
+      "file": "levels/L0017_trong-hoa-van.json",
+      "sha256": "b1ae448d1056823961485d4d447c9cc2fcbdb8ae2f0e16b4d2b824b1b5b81706"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000006",
+      "file": "levels/L0018_trong-totem.json",
+      "sha256": "3f74e541093f71b1e6da25e695a31b09d89d6f4b9901b511170f947c648073f6"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000007",
+      "file": "levels/L0019_lap-phuong-tim.json",
+      "sha256": "7c32fa30673de43be8acf8b2c70740f60b32ee48db8b76803e44749edf84f5c8"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000008",
+      "file": "levels/L0008_ca-he.json",
+      "sha256": "4141891cee43800cd6675d96bb7f106e12712c0bcabdf008c75ffeff7751a861"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000009",
+      "file": "levels/L0009_bach-tuoc.json",
+      "sha256": "a0f392838a3e1f7b2c1cebc9436cd008a85a02a9dee5109bf5799b7fdc486939"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000010",
+      "file": "levels/L0010_tau-ngam.json",
+      "sha256": "702580da59f7219044524edd70ab91287110b274da4790b6c12e257d28dda441"
+    },
+    {
+      "levelId": "10000000-0000-4000-8000-000000000023",
+      "file": "levels/L0020_bao-ruong-xanh.json",
+      "sha256": "35d02dc49cadae81e7b276db99919b2c7696e17a87aa1652d0ae190ae345c5c8"
+    }
+  ]
+}

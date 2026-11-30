@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000008",
+  "displayName": "Cá hề",
+  "model": "models/team_ca_he.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 53,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.88,
+    "min": 28,
+    "median": 44,
+    "p90": 54,
+    "goldPer": 2.8266,
+    "rainPer": 8.0027,
+    "incomplete": 0,
+    "emptyFish": 8491,
+    "contentHash": "c8315aa989090580e2e3ea3225f725a2061b81faa85b61ab21c2facb40f4c8da",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

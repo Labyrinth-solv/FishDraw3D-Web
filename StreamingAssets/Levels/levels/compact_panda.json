@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000017",
+  "displayName": "Gấu trúc",
+  "model": "models/fishdraw_panda.json",
+  "tier": "med",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 18,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.9,
+    "min": 8,
+    "median": 14,
+    "p90": 19,
+    "goldPer": 2.8524,
+    "rainPer": 4.2151,
+    "incomplete": 0,
+    "emptyFish": 5707,
+    "contentHash": "59b89e67df1960950542f24e4db053ac83e5ba93daabd70bc776e1675ddc7985",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

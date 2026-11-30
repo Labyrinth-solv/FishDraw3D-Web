@@ -1,0 +1,56 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000023",
+  "displayName": "Bảo rương kho báu",
+  "model": "models/team_bao_ruong_xanh.json",
+  "tier": "med",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 38,
+  "tutorial": false,
+  "hiddenItems": [
+    {
+      "id": "key_1",
+      "assetKey": "hidden_key",
+      "displayName": "Chìa khóa vàng",
+      "minX": 2,
+      "minY": 7,
+      "minZ": 4,
+      "maxX": 4,
+      "maxY": 9,
+      "maxZ": 6,
+      "revealThreshold": 0.55,
+      "rotY": 25.0,
+      "scale": 0.95
+    },
+    {
+      "id": "trophy_1",
+      "assetKey": "hidden_trophy",
+      "displayName": "Cúp vàng",
+      "minX": 6,
+      "minY": 3,
+      "minZ": 4,
+      "maxX": 8,
+      "maxY": 5,
+      "maxZ": 6,
+      "revealThreshold": 0.55,
+      "rotY": -20.0,
+      "scale": 0.95
+    }
+  ],
+  "baked": {
+    "runs": 200,
+    "winRate": 0.84,
+    "min": 5,
+    "median": 31,
+    "p90": 41,
+    "goldPer": 4.7762,
+    "rainPer": 25.7913,
+    "incomplete": 0,
+    "emptyFish": 182,
+    "contentHash": "267b68f7c679dd3362b2d7f7f6e8f41d87d6f0732fc40c81ce3704b768065ce4",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  },
+  "HasHiddenItems": true
+}

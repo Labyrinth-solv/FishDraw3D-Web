@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000005",
+  "displayName": "Quả táo",
+  "model": "models/team_apple.json",
+  "tier": "hell",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 26,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.71,
+    "min": 9,
+    "median": 24,
+    "p90": 31,
+    "goldPer": 2.9822,
+    "rainPer": 6.0161,
+    "incomplete": 0,
+    "emptyFish": 8310,
+    "contentHash": "e18c1f188e7b5f8ea5d23e78d0467dd50907eaa1c683334c1cea2cade7f586b3",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

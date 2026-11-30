@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000007",
+  "displayName": "Lập phương trái tim",
+  "model": "models/team_lap_phuong_tim.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 100,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.85,
+    "min": 64,
+    "median": 89,
+    "p90": 103,
+    "goldPer": 3.501,
+    "rainPer": 14.0982,
+    "incomplete": 0,
+    "emptyFish": 9320,
+    "contentHash": "2e9a65629939bb0fce7b80ad77a85ce847cacaec32e3d9a7080cb3c4b3936013",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

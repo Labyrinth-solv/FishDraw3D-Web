@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000004",
+  "displayName": "Hộp quà sọc",
+  "model": "models/team_gift_box.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 23,
+  "tutorial": false,
+  "baked": {
+    "runs": 1000,
+    "winRate": 0.981,
+    "min": 11,
+    "median": 18,
+    "p90": 21,
+    "goldPer": 2.7967,
+    "rainPer": 2.7525,
+    "incomplete": 0,
+    "emptyFish": 31368,
+    "contentHash": "ebb8ccbf5ed82eca0f077f954eef4b3fc375e4ecd6c2dd3724563592a0318bae",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000009",
+  "displayName": "Bạch tuộc",
+  "model": "models/team_bach_tuoc.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 53,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.935,
+    "min": 20,
+    "median": 41,
+    "p90": 51,
+    "goldPer": 2.7783,
+    "rainPer": 5.9024,
+    "incomplete": 0,
+    "emptyFish": 7711,
+    "contentHash": "c34f1528545d684bc057196235b9fa046576089bcf9c176542f5406dac5b997c",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

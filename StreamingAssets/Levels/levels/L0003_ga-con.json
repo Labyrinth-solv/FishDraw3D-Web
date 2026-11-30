@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000003",
+  "displayName": "Gà con",
+  "model": "models/team_chick.json",
+  "tier": "med",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 31,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.835,
+    "min": 14,
+    "median": 26,
+    "p90": 33,
+    "goldPer": 4.3718,
+    "rainPer": 10.8879,
+    "incomplete": 0,
+    "emptyFish": 6897,
+    "contentHash": "115e6d6818017eb9c60d54ebcf765a0263ab046305a5bbacae595010fcd25af7",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

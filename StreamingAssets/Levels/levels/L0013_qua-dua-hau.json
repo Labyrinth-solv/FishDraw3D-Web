@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000013",
+  "displayName": "Quả dưa hấu",
+  "model": "models/team_dua_hau.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 75,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.82,
+    "min": 42,
+    "median": 67,
+    "p90": 80,
+    "goldPer": 3.3903,
+    "rainPer": 13.3811,
+    "incomplete": 0,
+    "emptyFish": 9607,
+    "contentHash": "0e9a3cf53356b8cdec26cb5856b89e8a3b6a0ec5dd4ea9b6c4147168338b6ae2",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

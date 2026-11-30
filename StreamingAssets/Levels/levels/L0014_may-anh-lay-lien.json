@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000014",
+  "displayName": "Máy ảnh lấy liền",
+  "model": "models/team_may_anh_lay_lien.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 87,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.96,
+    "min": 52,
+    "median": 71,
+    "p90": 83,
+    "goldPer": 2.8901,
+    "rainPer": 8.3609,
+    "incomplete": 0,
+    "emptyFish": 8871,
+    "contentHash": "ea4acb8f1b3a6ff2fedc40a92718175fb211f72629e210f09f2183b794626d7e",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

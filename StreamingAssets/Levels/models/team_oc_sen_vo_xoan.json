@@ -1,0 +1,45 @@
+{
+  "key": "teamSpiralSnail",
+  "displayName": "Ốc sên vỏ xoắn",
+  "source": "Animal_snail",
+  "dims": [
+    11,
+    18,
+    21
+  ],
+  "colorMap": {
+    "1": "G",
+    "2": "Y",
+    "3": "O",
+    "6": "Y",
+    "10": "G",
+    "11": "N",
+    "12": "Y",
+    "13": "O",
+    "16": "G",
+    "17": "Y",
+    "22": "N",
+    "27": "N"
+  },
+  "layers": [
+    ".........................A111A.....A11111A...111111111..A1111111A..111111111.A11111111111111111111A11111111111A11111111111111111111A11111111111A11111111111111111111A.111111111..A11111111..11111111A...1111111.....A111A..............",
+    "...............111......AABBBAA...1HGBBBGH1..AHGBBBGHA.1HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH11HHGBBBGHH1.1HGBBBGH1..11GBGBG11....11111..............",
+    "..............A111A.....AGBBBGA...DH33333HD..DH33333HD.DH3333333HDDH3333333HDDH3333333HD2H3333333HDDH3333333HD2H3333333H2DH3333333HD2H3333333H2DH3333333HD2H3333333H2DH3333333HD2H3333333H2.1H33333HD..11GBBBG12....11111..............",
+    "..............DDDDD.....DGBBBGD...DH33333HD..DH3MMM3HD..DH3MMM3HD..2H3M6M3H2..2H36663H2..DH36G63H2..2H3GGG3H2..DH3GHG3HD..2H3GGG3H2.DH366G663HD2H3M666M3H2DH3MM6MM3HD2H3MMMMM3H2.DH3MMM3HD..2HG333GH2...DDBBBDD......DDD...............",
+    "..............DDDDD.....DGBBBGD....DG333GD...DG3M6M3GD..2H3M6M3H2...2G3663H2..2G36G63G2..AG3GHG3GA..AG3GHG3GD..2G3HHH3G2..DG3GHG3GD.AH36GGG63HAAH366G663HA2H3M666M3HADH3MM6MM3HAAH3MMMMM3HAAHG33333GHA.AAGBBBGAA....AAAAA..............",
+    "..............DDDDD.....DGBBBGD....DG333GD....2G333G2....2G363G2....AG3G3GA...AG3GHG3GA..AG3GHG3GA..2G3HHH3G2..DG3HHH3GD..AG3HHH3GA.AH3GGHGG3HA2H36GGG63H2DH366G663HD2H3M666M3H2DH3MMMMM3HDAH3333333HA.AGGBBBGGA...AAAAAAA.............",
+    "..............DDDDD......DBBBD......DB3BD......2BBB2.....2G333G2....AG3H3GA...AG3HHH3GA..AG3HHH3GA..DG3HHH3GD..2G3HHH3G2.AH3HHHHH3HA2H3GHHHG3H2AH3GGHGG3HA2H36GGG63H2AH3666663HD2H3M666M3H2AH3333333HA.AGGBBBGGA...AAAAAAA.............",
+    "..............DDDDD......DBBBD......DBBBD......2BDB2......2BBB2.....AG333GAAC.AG3HHH3GHC.AG3HHHH3HC.2G3HHH3G2..DG3HHH3GD.AH3HHHHH3HAAH3GHHHG3HA2H3GGHGG3H2AH36GGG63HAAH3666663HADH3M666M3HD2H3333333H2.AGGBBBGGA...AAAAAAA.............",
+    ".....A.........DAD.......DBBBD......DBDBD.......D.D.......2.2.2.....AGBBBGAA..AG33333GHC.AG3GHG3GA..AG3HHH3GA..2G3HHH3G2..DG3HHH3GD.AH3GGHGG3HAAH36GGG63HAAH366G663HAAH3M666M3HD2H3MMMMM3H2AH3333333HA.AGGBBBGGA...AAAAAAA.............",
+    ".........................DDDDD......DDDDD.................22222.....AGBBBGAA..AG33333GHC.AG3GHG3GA..AG3GHG3GA..AG3HHH3GA..2G3GHG3G2..DG3GGG3GD..2G36G63G2.DH3M666M3HD2H3MM6MM3H2DH3MMMMM3HAAH3333333HA.AGGBBBGGA...AAAAAAA.............",
+    ".........................DD.DD......DD.DD............................AAAAAAAC..AGBBBGGHC.AG33333GA..AG3GGG3GA..AG3GHG3GA..AG3GGG3GA..2G36G63G2..DG36663GD.2H3MM6MM3H2DH3MMMMM3HAAH3MMMMM3HA.AG33333GA..AAGBBBGAA....AAAAA..............",
+    "..222.222....2DD.DD2....DGBDBGD....DGBDBGD.....DD.DD..................AAA......AABBBAAAC..AGBBBGAA..DG33333GD..DG33333GD..AG33333GA..AG33333GA..AG33333GA.AH3333333HAAH3333333HA.AG33333GA..AGBBBBBGA...AAADAAA........................",
+    "..2A222A2....2BBDBB2....DB3B3BD....DBBBBBD....DDDDDDD............................AAA.......AAAAA.....DBBBBBD....DBBBBBD...AGBBBBBGA..AGBBBBBGA..AGBBBBBGA..AGBBBBBGA..AGBBBBBGA..AABBBBBAA...AAADAAA.....2...2.........................",
+    "..222.222...22B2.2B22..2GBBRBBG2..2G3BBB3G2..22BBDBB22...2222222......................................D222D......DDDDD.....AAD2DAA....AAD2DAA....AAD2DAA....AAD2DAA....AADDDAA.....AADAA.................2...2.........................",
+    "..............DD.DD.....DDDDDDD....DBDDDBD.....DD.DD.....................................................................................................................................................2...2.........................",
+    "....................................D...D..............................................................................................................................................................222222222..222222222..222222222.",
+    "....................................D...D....................................................................................................................................................................................2.......2.",
+    ".........................A...A......A...A.............................................................................................................................................................................................."
+  ],
+  "expectedVoxels": 2224
+}

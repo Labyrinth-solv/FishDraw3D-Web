@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "tutorial": {
+    "syms": 4,
+    "lens1": 1,
+    "lens2": 0,
+    "pSym": 0.05,
+    "hidden": 0
+  },
+  "tiers": [
+    {
+      "id": "easy",
+      "label": "Dễ",
+      "chipColorHex": "#5CC81E",
+      "gen": {
+        "pColor": 0.7,
+        "pSym": 0.25,
+        "lens1": 0.8,
+        "lens2": 0.18,
+        "syms": 4,
+        "hidden": 0,
+        "maxSameHead": 5,
+        "linkPairChance": 0
+      },
+      "special": {
+        "goldMin": 5,
+        "goldTwoAt": 6,
+        "rainbowMin": 7,
+        "goldRadius": 2.3,
+        "rainbowRadius": 5.5,
+        "goldMinCubes": 8,
+        "rainbowMinCubes": 72,
+        "goldMaxCubes": 12,
+        "rainbowMaxCubes": 160
+      },
+      "pity": {
+        "steps": [
+          0,
+          0.08,
+          0.15,
+          0.22
+        ],
+        "pityCap": 0.22,
+        "liveAssist": 0.05,
+        "bps": 4
+      },
+      "stock": {
+        "undo": 5,
+        "hint": 5
+      },
+      "continueStrokes": 5,
+      "targetWinRate": 0.97,
+      "limitFloorOffset": 4,
+      "limitExtraStrokes": 2
+    },
+    {
+      "id": "med",
+      "label": "Trung bình",
+      "chipColorHex": "#3898FF",
+      "gen": {
+        "pColor": 0.5,
+        "pSym": 0.47,
+        "lens1": 0.6,
+        "lens2": 0.32,
+        "syms": 5,
+        "hidden": 0.05,
+        "maxSameHead": 7,
+        "linkPairChance": 0.6
+      },
+      "special": {
+        "goldMin": 5,
+        "goldTwoAt": 6,
+        "rainbowMin": 7,
+        "goldRadius": 2.3,
+        "rainbowRadius": 5.5,
+        "goldMinCubes": 8,
+        "rainbowMinCubes": 72,
+        "goldMaxCubes": 12,
+        "rainbowMaxCubes": 160
+      },
+      "pity": {
+        "steps": [
+          0,
+          0.08,
+          0.15,
+          0.22
+        ],
+        "pityCap": 0.22,
+        "liveAssist": 0.05,
+        "bps": 3
+      },
+      "stock": {
+        "undo": 3,
+        "hint": 3
+      },
+      "continueStrokes": 3,
+      "targetWinRate": 0.75,
+      "limitFloorOffset": 2,
+      "limitExtraStrokes": 0
+    },
+    {
+      "id": "hard",
+      "label": "Khó",
+      "chipColorHex": "#FF9A2E",
+      "gen": {
+        "pColor": 0.35,
+        "pSym": 0.34,
+        "lens1": 0.45,
+        "lens2": 0.4,
+        "syms": 5,
+        "hidden": 0.12,
+        "maxSameHead": 5,
+        "linkPairChance": 0.72
+      },
+      "special": {
+        "goldMin": 5,
+        "goldTwoAt": 6,
+        "rainbowMin": 7,
+        "goldRadius": 2.3,
+        "rainbowRadius": 5.5,
+        "goldMinCubes": 8,
+        "rainbowMinCubes": 72,
+        "goldMaxCubes": 12,
+        "rainbowMaxCubes": 160
+      },
+      "pity": {
+        "steps": [
+          0,
+          0.08,
+          0.15,
+          0.22
+        ],
+        "pityCap": 0.22,
+        "liveAssist": 0.05,
+        "bps": 2.3
+      },
+      "stock": {
+        "undo": 2,
+        "hint": 1
+      },
+      "continueStrokes": 3,
+      "targetWinRate": 0.4,
+      "limitFloorOffset": 1,
+      "limitExtraStrokes": 0
+    },
+    {
+      "id": "hell",
+      "label": "Rất khó",
+      "chipColorHex": "#FF4F63",
+      "gen": {
+        "pColor": 0.2,
+        "pSym": 0.3,
+        "lens1": 0.35,
+        "lens2": 0.45,
+        "syms": 5,
+        "hidden": 0.2,
+        "maxSameHead": 5,
+        "linkPairChance": 0.72
+      },
+      "special": {
+        "goldMin": 5,
+        "goldTwoAt": 6,
+        "rainbowMin": 7,
+        "goldRadius": 2.3,
+        "rainbowRadius": 5.5,
+        "goldMinCubes": 8,
+        "rainbowMinCubes": 72,
+        "goldMaxCubes": 12,
+        "rainbowMaxCubes": 160
+      },
+      "pity": {
+        "steps": [
+          0,
+          0.08,
+          0.15,
+          0.22
+        ],
+        "pityCap": 0.1,
+        "liveAssist": 0.05,
+        "bps": 2.3
+      },
+      "stock": {
+        "undo": 1,
+        "hint": 0
+      },
+      "continueStrokes": 2,
+      "targetWinRate": 0.12,
+      "limitFloorOffset": 0,
+      "limitExtraStrokes": 0
+    }
+  ]
+}

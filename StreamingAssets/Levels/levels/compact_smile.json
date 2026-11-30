@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000022",
+  "displayName": "Mặt cười",
+  "model": "models/fishdraw_smile.json",
+  "tier": "med",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 27,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.9,
+    "min": 10,
+    "median": 20,
+    "p90": 28,
+    "goldPer": 3.4422,
+    "rainPer": 7.01,
+    "incomplete": 0,
+    "emptyFish": 6774,
+    "contentHash": "79724c0ac2f0f96bb98136f40a4974b9de8511413e7eb9e049931e6445422200",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000016",
+  "displayName": "Đồng xu la bàn",
+  "model": "models/fishdraw_compass_coin.json",
+  "tier": "easy",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 13,
+  "tutorial": true,
+  "baked": {
+    "runs": 200,
+    "winRate": 1,
+    "min": 6,
+    "median": 9,
+    "p90": 12,
+    "goldPer": 2.1704,
+    "rainPer": 3.5161,
+    "incomplete": 0,
+    "emptyFish": 7468,
+    "contentHash": "56d2d49924ca56a5681b9d92d5b52727010c93d1708e659d5f0524615c1a5b5b",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

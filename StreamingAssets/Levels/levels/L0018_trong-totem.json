@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000006",
+  "displayName": "Trống Totem",
+  "model": "models/team_trong_totem.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 92,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.835,
+    "min": 58,
+    "median": 83,
+    "p90": 98,
+    "goldPer": 3.5372,
+    "rainPer": 14.1519,
+    "incomplete": 0,
+    "emptyFish": 9507,
+    "contentHash": "826706239557e55a625dc197fa564a870501d6958f88691cbe28d2e7284be5d7",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

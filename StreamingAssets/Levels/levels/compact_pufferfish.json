@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000019",
+  "displayName": "Cá nóc",
+  "model": "models/fishdraw_pufferfish.json",
+  "tier": "med",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 28,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.835,
+    "min": 11,
+    "median": 23,
+    "p90": 31,
+    "goldPer": 4.2516,
+    "rainPer": 10.5336,
+    "incomplete": 0,
+    "emptyFish": 7424,
+    "contentHash": "d52176ab3478c0720566ffcbdb3889dd660694908e6fbeeb3dd538bed8e346ea",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

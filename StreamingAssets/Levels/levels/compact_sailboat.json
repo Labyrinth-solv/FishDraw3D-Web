@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000018",
+  "displayName": "Thuyền buồm",
+  "model": "models/fishdraw_sailboat.json",
+  "tier": "med",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 15,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.87,
+    "min": 6,
+    "median": 11,
+    "p90": 16,
+    "goldPer": 3.5653,
+    "rainPer": 5.2366,
+    "incomplete": 0,
+    "emptyFish": 7345,
+    "contentHash": "fadbde98650e39b7470b4f41fadb81a968f41271adcc6d5b0d66a497aee8df20",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

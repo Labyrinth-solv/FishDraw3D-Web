@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000010",
+  "displayName": "Tàu ngầm",
+  "model": "models/team_tau_ngam.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 57,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.99,
+    "min": 28,
+    "median": 44,
+    "p90": 50,
+    "goldPer": 2.5275,
+    "rainPer": 5.2467,
+    "incomplete": 0,
+    "emptyFish": 7790,
+    "contentHash": "2ab0cf4a3a1b262f6538b723483d7a6eb23dc0ed8215e4b4db695b97d6431afe",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

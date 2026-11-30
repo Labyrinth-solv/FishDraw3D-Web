@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000011",
+  "displayName": "Trống lễ hội",
+  "model": "models/team_trong_le_hoi.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 84,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.705,
+    "min": 52,
+    "median": 80,
+    "p90": 91,
+    "goldPer": 4.8078,
+    "rainPer": 21.2584,
+    "incomplete": 0,
+    "emptyFish": 10335,
+    "contentHash": "dbf71fdabc68ea539d4d6531b29b8780ac9ed8edd951dde5b03dd30ba110af10",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

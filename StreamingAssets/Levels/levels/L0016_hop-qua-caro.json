@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000001",
+  "displayName": "Hộp quà caro",
+  "model": "models/team_hop_qua_caro.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 75,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.825,
+    "min": 42,
+    "median": 65,
+    "p90": 80,
+    "goldPer": 3.4921,
+    "rainPer": 12.6689,
+    "incomplete": 0,
+    "emptyFish": 9077,
+    "contentHash": "c41dda5b17a04134f1c63438f32c9fa1bcb3ec9c24294befa8c3733ac152d47d",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

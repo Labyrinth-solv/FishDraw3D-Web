@@ -1,0 +1,25 @@
+{
+  "levelId": "10000000-0000-4000-8000-000000000002",
+  "displayName": "Trống hoa văn",
+  "model": "models/team_trong_hoa_van.json",
+  "tier": "hard",
+  "rows": 3,
+  "columns": 0,
+  "fishPerBubble": 3,
+  "strokeLimit": 93,
+  "tutorial": false,
+  "baked": {
+    "runs": 200,
+    "winRate": 0.86,
+    "min": 51,
+    "median": 81,
+    "p90": 97,
+    "goldPer": 3.4108,
+    "rainPer": 13.4406,
+    "incomplete": 0,
+    "emptyFish": 9494,
+    "contentHash": "dec0424bc2ea4b991bfb168124215c0255516867ad05c8f33917e48fa420427b",
+    "generatorVersion": 5,
+    "bakedAt": "2026-11-30T16:28:30Z"
+  }
+}

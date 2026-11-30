@@ -1,0 +1,42 @@
+{
+  "key": "teamBaoRuongXanh",
+  "displayName": "Bảo rương xanh",
+  "source": "Toy_treasureBLue_Common",
+  "dims": [
+    12,
+    13,
+    11
+  ],
+  "colorMap": {
+    "1": "Y",
+    "2": "R",
+    "3": "R",
+    "4": "O",
+    "10": "B",
+    "11": "R",
+    "12": "Y",
+    "13": "B",
+    "15": "Y",
+    "21": "Y",
+    "22": "O",
+    "23": "R",
+    "24": "W",
+    "27": "W"
+  },
+  "layers": [
+    ".........................dddddddddd.dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.dddddddddd.",
+    ".........................dmmmmmmmmd.daoaoaoaoaadmoaoaoaoaoommaoa2ao2oaammrrrrrrrrrrmmrrrrrrrrrrmmrrrrrrrrrrmdrrrrrrrrrrd.dmmmmmmmmd.",
+    ".........................dmnnnnnnmd.dooaoaoaoaodmaaoaoaoaoamnooa2ao2oaonnrrrrrrrrrrnnrrrrrrrrrrnmrrrrrrrrrrmdrrrrrrrrrrd.dmnnnnnnmd.",
+    "...............cccccc....dmmmmmmmmd.daaaoaoaooadmoaoaoaoaoommaoa2ao2oaammoao4444aoomma22444422amma..4444..omdo.bb..bb.ad.dmmmmmmmmd.",
+    "....cccc......cccccccc..fffffffffffffooaoaoaoaoffaaoaoaoaoaffooaoaoaoaoffaaaccccooaffa.2cccc2.affo..cccc..offa..bbbb..offfffffffffff",
+    "...cc22cc.....cccccccc..dddddddddddddaoaoaoaoaaddoaoaoaoaooddaaaoaoaooaddooo4444aaoddo.244442.odda..4444..addo.bbbbbb.od.dddddddddd.",
+    "...cc22cc.....cccccccc..ddddddddddddmooaoaoaoaommaaoaoaoaoammoo1cccc1aommaaccccccoammoaccccccaommaoccccccoamdobbbaabbbod.dddddddddd.",
+    "....cc2c......cccccccc..ddddddddddddmaoaoaoaoaam3oaoaoaoaoo33aoc2cc2caa33oaccccccoo33aoccccccaa3moaccccccoomdabbbaabbbad.dddddddddd.",
+    "...............cccccc...ddmmmmmmmmddmooaoaoaoaodmaaoaoaoaoam3ooclcclcao33aaccccccoa3mooccccccaommaaccccccoamdoobbaabbaod.dmmmmmmmmd.",
+    "........................ddm333333md.daaoaoaoaoadmoaoaoaoaoommaoaoaoaoaammoaoaoaoaoommaoa4ao4oaamdoaoaoaoaood.dm333333md.............",
+    ".........................dm333333md.dooaoaoaoaoddaaoaoaoaoadmooaoaoaoaommaaoaoaoaoamdooa4ao4oaoddaaoaoaoaoad.dm333333md.............",
+    ".....................................dm333333md.doaoaoaoaooddaoaoaoaoaaddoaocoacaooddaoa4ao4oaad.dm333333md.........................",
+    ".................................................dm333333md..dm333333md..dm333333md..dm333333md....................................."
+  ],
+  "expectedVoxels": 1279
+}
